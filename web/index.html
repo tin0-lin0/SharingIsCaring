@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sharing is Caring</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 7V5q0-1 1-1h6l3 3h9q1 0 1 1v10q0 2-2 2H4q-2 0-2-2Z" fill="currentColor" fill-opacity=".18"/><path d="M2 10h20"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6q-2 0-2 2v16q0 2 2 2h12q2 0 2-2V8Z M14 2v6h6M9 13h6M9 17h4"/></symbol>
+<symbol id="archive" viewBox="0 0 24 24"><path d="M3 8h18v12H3ZM2 4h20v4H2ZM10 12h4"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="refresh" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1 6M20 4v6h-6"/></symbol>
+</svg>
+<header><div class="wrap"><strong><img src="/icon.svg" width="36" height="36" alt="">Sharing is Caring</strong><span id="status">Connecting</span></div></header>
+<main class="wrap">
+<section id="library" hidden>
+<nav id="crumbs" aria-label="Breadcrumb"></nav>
+<div class="toolbar">
+<div><h1 id="title">Shared files</h1><p id="summary"></p></div>
+<div class="actions"><label><svg><use href="#search"/></svg><input id="filter" type="search" placeholder="Search this folder" aria-label="Search this folder"></label>
+<button id="reload" title="Refresh folder" aria-label="Refresh folder"><svg><use href="#refresh"/></svg></button></div>
+</div>
+<section class="table">
+<div class="row head"><button data-sort="Name">Name ↑</button><button data-sort="Modified">Modified</button><button data-sort="Size">Size</button></div>
+<div id="rows"></div>
+</section>
+<footer>Read-only access <span>•</span> Individual downloads</footer>
+</section>
+<div id="message" role="status">Connecting to the host…</div>
+</main>
+</body>
+</html>

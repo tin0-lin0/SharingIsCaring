@@ -1,0 +1,7 @@
+*.exe
+*.test
+*.out
+.local/
+SharingIsCaring.ini
+SharingIsCaring.activity.log
+SharingIsCaring.activity.log.1

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="28" viewBox="0 0 90 28" role="img" aria-label="Go 1.27">
+  <title>Go 1.27</title>
+  <rect x=".5" y=".5" width="89" height="27" rx="6" fill="#161b30" stroke="#414966"/>
+  <g transform="translate(9 5)" color="#63e4f3" fill="#63e4f3">
+    <path d="M1 4h7M3 9h6M1 14h7m3-10 5 5-5 5" stroke="currentColor" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="58" y="18.5" text-anchor="middle" fill="#f1f4ff" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">Go 1.27</text>
+</svg>
